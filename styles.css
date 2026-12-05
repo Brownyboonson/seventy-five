@@ -1,0 +1,103 @@
+:root {
+  color-scheme: dark;
+  --board: #1c3a2e;
+  --chalk: #f4f1e4;
+  --dust: #c9d7c4;
+  --mark: #e6c36a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255, 255, 255, 0.05), transparent 40%),
+    var(--board);
+  color: var(--chalk);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+}
+
+main {
+  width: min(640px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+
+.eyebrow {
+  margin: 0;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: var(--dust);
+}
+
+h1 {
+  margin: 0.3rem 0 0;
+  font-family: "Iowan Old Style", Palatino, Georgia, serif;
+  font-weight: 500;
+  font-size: 3.2rem;
+}
+
+.lead { color: var(--dust); max-width: 38rem; }
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 0.8rem;
+  align-items: end;
+  margin-top: 1.5rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  color: var(--dust);
+  font-size: 0.92rem;
+}
+
+input, button { font: inherit; }
+
+input {
+  background: transparent;
+  color: var(--chalk);
+  border: 0;
+  border-bottom: 2px solid var(--dust);
+  padding: 0.45rem 0;
+  border-radius: 0;
+}
+
+button {
+  background: var(--mark);
+  color: #1c1404;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--mark);
+  outline-offset: 3px;
+}
+
+.error { min-height: 1.2em; color: #f0b4a4; }
+
+.rate {
+  margin: 0.6rem 0 0;
+  font-family: "Iowan Old Style", Palatino, Georgia, serif;
+  font-size: 4rem;
+  line-height: 1;
+}
+
+#result p:last-child {
+  margin: 0.4rem 0 0;
+  max-width: 36rem;
+  font-size: 1.15rem;
+}
+
+@media (max-width: 640px) {
+  form { grid-template-columns: 1fr; }
+  h1 { font-size: 2.5rem; }
+  .rate { font-size: 3.2rem; }
+}

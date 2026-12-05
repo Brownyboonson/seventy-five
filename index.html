@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Seventy-five</title>
+    <meta name="description" content="How many classes you can miss and still keep 75% attendance." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">College attendance</p>
+      <h1>Seventy-five</h1>
+      <p class="lead">The line is 75%. Put in the classes held and the classes you attended.</p>
+
+      <form id="form">
+        <label>
+          Classes held
+          <input id="held" type="number" inputmode="numeric" min="0" step="1" value="40" required />
+        </label>
+        <label>
+          Classes attended
+          <input id="attended" type="number" inputmode="numeric" min="0" step="1" value="32" required />
+        </label>
+        <button type="submit">Check</button>
+      </form>
+      <p id="error" class="error" role="alert"></p>
+      <section id="result" aria-live="polite"></section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
